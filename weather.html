@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard - Clima en Tiempo Real</title>
+    <link rel="stylesheet" href="weather-styles.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <h1>🌤️ Weather Dashboard</h1>
+            </div>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Buscar ciudad..." />
+                <button id="searchBtn">Buscar</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Loading Spinner -->
+    <div id="loading" class="loading">
+        <div class="spinner"></div>
+        <p>Cargando datos del clima...</p>
+    </div>
+
+    <!-- Error Message -->
+    <div id="error" class="error-message"></div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Weather Card Principal -->
+        <section class="main-weather" id="mainWeather">
+            <div class="weather-card" id="weatherCard">
+                <div class="city-info">
+                    <h2 id="cityName">Cargando...</h2>
+                    <p id="weatherDesc"></p>
+                    <p id="lastUpdate"></p>
+                </div>
+                <div class="weather-main">
+                    <div class="temperature">
+                        <span id="temp">--</span>
+                        <span class="unit">°C</span>
+                    </div>
+                    <div class="weather-icon" id="weatherIcon">🌤️</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Weather Details -->
+        <section class="weather-details" id="weatherDetails">
+            <h2>Detalles del Clima</h2>
+            <div class="details-grid">
+                <div class="detail-card">
+                    <div class="detail-icon">💧</div>
+                    <h3>Humedad</h3>
+                    <p id="humidity">-- %</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">💨</div>
+                    <h3>Viento</h3>
+                    <p id="windSpeed">-- km/h</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">🌡️</div>
+                    <h3>Sensación Térmica</h3>
+                    <p id="feelsLike">-- °C</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">🔽</div>
+                    <h3>Presión</h3>
+                    <p id="pressure">-- mb</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">👁️</div>
+                    <h3>Visibilidad</h3>
+                    <p id="visibility">-- km</p>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">☁️</div>
+                    <h3>Nubosidad</h3>
+                    <p id="cloudiness">-- %</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Forecast -->
+        <section class="forecast" id="forecast">
+            <h2>Pronóstico de 5 Días</h2>
+            <div class="forecast-grid" id="forecastGrid">
+                <!-- Se llenará con JavaScript -->
+            </div>
+        </section>
+
+        <!-- Ciudades Favoritas -->
+        <section class="favorites" id="favorites">
+            <h2>Ciudades Favoritas</h2>
+            <div class="favorites-grid" id="favoritesGrid">
+                <!-- Se llenará dinámicamente -->
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>🌍 Weather Dashboard - Datos en tiempo real desde OpenWeatherMap API</p>
+            <p>© 2026 Deko24-dev. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="weather-script.js"></script>
+</body>
+</html>
